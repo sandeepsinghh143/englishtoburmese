@@ -1,0 +1,195 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const breadcrumbs = [
+  { name: 'Blog', path: '/blog' },
+  { name: 'Zawgyi vs Unicode in Burmese Translation', path: '/blog/zawgyi-vs-unicode-burmese-translation' },
+];
+
+const title = 'Zawgyi vs Unicode in Burmese Translation: How to Prevent Garbled Text | englishtoburmese.com';
+const description =
+  'Understand the difference between Zawgyi and Unicode Myanmar script, why garbled text happens when translating English to Burmese, and how to guarantee clean Unicode output.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: 'Zawgyi vs Unicode in Burmese Translation: How to Prevent Garbled Text',
+    description,
+    url: 'https://englishtoburmese.com/blog/zawgyi-vs-unicode-burmese-translation',
+    datePublished: '2026-12-11',
+    dateModified: '2026-12-11',
+    author: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      url: 'https://englishtoburmese.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      logo: 'https://englishtoburmese.com/logo.png',
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': 'https://englishtoburmese.com/blog/zawgyi-vs-unicode-burmese-translation',
+    },
+  },
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  current="blog"
+  path="/blog/zawgyi-vs-unicode-burmese-translation"
+  type="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={jsonLd}
+>
+  <article class="legal">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/">
+            <span itemprop="name">Home</span>
+          </a>
+          <meta itemprop="position" content="1" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/blog">
+            <span itemprop="name">Blog</span>
+          </a>
+          <meta itemprop="position" content="2" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" aria-current="page">
+          <span itemprop="name">Zawgyi vs Unicode in Burmese Translation</span>
+          <meta itemprop="position" content="3" />
+        </li>
+      </ol>
+    </nav>
+
+    <header class="article-header">
+      <p class="legal-kicker">Unicode &amp; Script Guide</p>
+      <h1>Zawgyi vs Unicode in Burmese Translation: How to Prevent Garbled Text</h1>
+      <div class="article-meta">
+        <span>Published: 11 December 2026</span>
+        <span>•</span>
+        <span>6 min read</span>
+        <span>•</span>
+        <span>By englishtoburmese.com Editorial Team</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      <p>
+        If you have ever copied a Burmese translation into Facebook, WhatsApp, Viber, or a Microsoft Word document only to see broken circles, misplaced vowel marks, or unreadable boxes, you have run into the classic <strong>Zawgyi vs. Unicode</strong> encoding conflict.
+      </p>
+
+      <p>
+        For more than a decade, Myanmar’s digital ecosystem was split between two incompatible ways of encoding the same Burmese alphabet. Understanding why this happens—and how to keep your <strong>English to Burmese translation</strong> strictly in Unicode—saves hours of formatting headaches.
+      </p>
+
+      <div class="callout-box">
+        <p>
+          <strong>Quick Takeaway:</strong> Always use a translator that outputs 100% standard <strong>Unicode Myanmar</strong> (<code>U+1000–U+109F</code>), such as <a href="/">englishtoburmese.com</a>. Avoid legacy Zawgyi fonts, which are no longer supported by modern operating systems, search engines, or messaging apps.
+        </p>
+      </div>
+
+      <h2>What Is the Difference Between Zawgyi and Unicode?</h2>
+      <p>
+        Both Zawgyi and Unicode display Burmese script, such as <span class="burmese-phrase">မင်္ဂလာပါ</span> (Mingalaba), but under the hood they store characters completely differently:
+      </p>
+      <ul>
+        <li>
+          <strong>Myanmar Unicode (ISO/IEC 10646):</strong> The official international standard. Every consonant, vowel, and medial has a fixed, logical code point in the <code>U+1000–U+109F</code> block. Rendering engines automatically shape stacked consonants and diacritics in the right order.
+        </li>
+        <li>
+          <strong>Zawgyi-One (Legacy):</strong> An ad-hoc font encoding created in 2005 before Unicode Myanmar was widely supported on phones. It overwrote unused Unicode slots with visual glyph variants—storing multiple slightly different versions of the same letter depending on where it sits in a syllable.
+        </li>
+      </ul>
+
+      <h2>Why Does Font Encoding Break Machine Translation?</h2>
+      <p>
+        Modern neural translation models are trained on <strong>Unicode</strong> text. When Zawgyi text is mixed into a workflow or pasted into a system expecting Unicode, several problems occur:
+      </p>
+      <ol>
+        <li>
+          <strong>Visual Corruption (Mojibake):</strong> Because Zawgyi repurposes Unicode code points, a Zawgyi string viewed on a modern iPhone, Android device, or Windows 11 PC renders with detached vowel signs, overlapping letters, or dotted circles (<code>◌</code>).
+        </li>
+        <li>
+          <strong>Broken Search and Indexing:</strong> A single Burmese word can be spelled several different ways in Zawgyi, whereas Unicode has one canonical representation. Searching a translated PDF or Word file fails when encodings are mixed.
+        </li>
+        <li>
+          <strong>Garbled Text-to-Speech (TTS):</strong> Speech engines—like the <strong>Play Burmese</strong> button on our translator—rely on predictable Unicode character sequences to pronounce syllables accurately.
+        </li>
+      </ol>
+
+      <h2>Side-by-Side Comparison: Unicode vs. Zawgyi</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspect</th>
+              <th>Standard Unicode (Recommended)</th>
+              <th>Zawgyi-One (Legacy)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Official Status</strong></td>
+              <td class="yes">Official Myanmar standard (since Oct 2019)</td>
+              <td>Deprecated / Legacy</td>
+            </tr>
+            <tr>
+              <td><strong>Device Compatibility</strong></td>
+              <td class="yes">Native on iOS, Android, macOS, Windows, Linux</td>
+              <td>Requires custom font installation</td>
+            </tr>
+            <tr>
+              <td><strong>Alphabetical Sorting &amp; Search</strong></td>
+              <td class="yes">Consistent &amp; searchable</td>
+              <td>Inconsistent across glyph variants</td>
+            </tr>
+            <tr>
+              <td><strong>Audio Playback (TTS)</strong></td>
+              <td class="yes">Accurate pronunciation</td>
+              <td>Often misreads or skips syllables</td>
+            </tr>
+            <tr>
+              <td><strong>Messaging Apps (Viber, Telegram, Facebook)</strong></td>
+              <td class="yes">Clean rendering everywhere</td>
+              <td>Broken diacritics on modern devices</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How to Guarantee Clean Unicode in Your Translations</h2>
+      <p>
+        Whether you are translating short messages or full documents, follow these three habits to keep your Burmese text readable everywhere:
+      </p>
+      <ol>
+        <li>
+          <strong>Use a Unicode-first translator:</strong> Every translation generated on <a href="/">englishtoburmese.com</a> is encoded in strict Unicode, whether you type English text, use <strong>Talk</strong> voice dictation, or upload a document.
+        </li>
+        <li>
+          <strong>Save documents in UTF-8:</strong> When exporting or downloading translated text (such as a <code>.txt</code> file from our <a href="/#file">TXT / Word / PDF tab</a>), keep the file encoding set to UTF-8 and use modern fonts like <em>Noto Sans Myanmar</em> or <em>Pyidaungsu</em>.
+        </li>
+        <li>
+          <strong>Avoid repeated back-and-forth conversion:</strong> Converting text repeatedly between Zawgyi and Unicode can introduce subtle spacing or tone-mark errors. Start in Unicode and stay in Unicode.
+        </li>
+      </ol>
+
+      <h2>Continue Learning</h2>
+      <p>
+        Ready to put clean Unicode translations into practice? Try our <a href="/">free English to Burmese translator</a> now, or read our step-by-step tutorial on <a href="/blog/how-to-translate-english-to-burmese">How to Translate English to Burmese</a> and our guide to <a href="/blog/translate-english-documents-to-burmese">Translating English PDF, Word &amp; Text Documents to Burmese</a>.
+      </p>
+    </div>
+
+    <div class="legal-nav-back">
+      <a href="/blog" class="btn-back">← Back to Blog</a>
+    </div>
+  </article>
+</Layout>

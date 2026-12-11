@@ -1,0 +1,174 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const breadcrumbs = [
+  { name: 'Blog', path: '/blog' },
+  { name: 'Translate English Documents to Burmese', path: '/blog/translate-english-documents-to-burmese' },
+];
+
+const title = 'How to Translate English PDF, Word & Text Documents to Burmese | englishtoburmese.com';
+const description =
+  'Step-by-step guide to translating English .pdf, .docx, and .txt documents into Unicode Burmese online, with side-by-side review, audio playback, and clean .txt export.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: 'How to Translate English PDF, Word & Text Documents to Burmese',
+    description,
+    url: 'https://englishtoburmese.com/blog/translate-english-documents-to-burmese',
+    datePublished: '2026-12-11',
+    dateModified: '2026-12-11',
+    author: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      url: 'https://englishtoburmese.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      logo: 'https://englishtoburmese.com/logo.png',
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': 'https://englishtoburmese.com/blog/translate-english-documents-to-burmese',
+    },
+  },
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  current="blog"
+  path="/blog/translate-english-documents-to-burmese"
+  type="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={jsonLd}
+>
+  <article class="legal">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/">
+            <span itemprop="name">Home</span>
+          </a>
+          <meta itemprop="position" content="1" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/blog">
+            <span itemprop="name">Blog</span>
+          </a>
+          <meta itemprop="position" content="2" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" aria-current="page">
+          <span itemprop="name">Translate English Documents to Burmese</span>
+          <meta itemprop="position" content="3" />
+        </li>
+      </ol>
+    </nav>
+
+    <header class="article-header">
+      <p class="legal-kicker">Document Workflow</p>
+      <h1>How to Translate English PDF, Word &amp; Text Documents to Burmese</h1>
+      <div class="article-meta">
+        <span>Published: 11 December 2026</span>
+        <span>•</span>
+        <span>6 min read</span>
+        <span>•</span>
+        <span>By englishtoburmese.com Editorial Team</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      <p>
+        Copying and pasting a multi-page English report, school handout, or Word letter paragraph by paragraph into a translation box is slow and error-prone. A dedicated document workflow lets you extract the English text and translate it into clean Unicode Burmese in one step.
+      </p>
+
+      <p>
+        In this guide, we cover how to translate <code>.pdf</code>, <code>.docx</code> (Microsoft Word), and <code>.txt</code> files from English to Burmese online, how to prepare files for the cleanest results, and when to pair machine translation with human review.
+      </p>
+
+      <div class="callout-box">
+        <p>
+          <strong>Fast Workflow:</strong> Open the <a href="/#file">TXT / Word / PDF tab</a> on englishtoburmese.com, drop in any supported file under 12 MB, and click <strong>Extract &amp; translate</strong>. You get side-by-side English and Unicode Burmese text, audio playback, and one-click <code>.txt</code> download.
+        </p>
+      </div>
+
+      <h2>Supported File Formats &amp; What Works Best</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Format</th>
+              <th>Best For</th>
+              <th>Tips for Clean Extraction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Plain Text (<code>.txt</code>, <code>.md</code>, <code>.csv</code>)</strong></td>
+              <td>Notes, scripts, exported chat logs, plain-text drafts</td>
+              <td>Save as UTF-8 for cleanest punctuation and special characters</td>
+            </tr>
+            <tr>
+              <td><strong>Microsoft Word (<code>.docx</code>)</strong></td>
+              <td>Letters, resumes, study guides, SOPs, reports</td>
+              <td>Keep headings and paragraphs simple; avoid text embedded inside images</td>
+            </tr>
+            <tr>
+              <td><strong>PDF (<code>.pdf</code>)</strong></td>
+              <td>Forms, brochures, research papers, manuals</td>
+              <td>Works best with selectable text-layer PDFs rather than flat camera scans</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Step-by-Step: Translating a Document to Burmese</h2>
+      <ol>
+        <li>
+          <strong>Switch to the Document Tab:</strong> Go to the <a href="/#file">TXT / Word / PDF tab</a> on the englishtoburmese.com translator.
+        </li>
+        <li>
+          <strong>Upload Your File:</strong> Drag and drop your <code>.txt</code>, <code>.docx</code>, or <code>.pdf</code> file (up to 12 MB) into the dropzone, or click to browse from your device.
+        </li>
+        <li>
+          <strong>Extract &amp; Translate:</strong> Click <strong>Extract &amp; translate</strong>. The tool reads the document text and displays the extracted English alongside the translated Unicode Burmese script.
+        </li>
+        <li>
+          <strong>Review, Listen, or Export:</strong> Use <strong>Copy Burmese</strong> to paste into another app, click <strong>Play Burmese</strong> to hear the translation spoken aloud, or click <strong>Download .txt</strong> to save a clean UTF-8 copy.
+        </li>
+      </ol>
+
+      <h2>Common Document Pitfalls (and How to Fix Them)</h2>
+      <ul>
+        <li>
+          <strong>Scanned PDFs with no text layer:</strong> If your PDF is a flat photo or scan where you cannot highlight words with your cursor, standard text extraction cannot read the pixels. Run OCR on the PDF first or convert it to a <code>.docx</code> file before uploading.
+        </li>
+        <li>
+          <strong>Multi-column layouts and dense tables:</strong> Complex magazine-style PDFs sometimes interleave columns during extraction. If a paragraph looks out of order, copy that section into the main <a href="/">Text tab</a> for targeted translation.
+        </li>
+        <li>
+          <strong>Legacy Zawgyi fonts in downstream apps:</strong> Always paste or open your downloaded <code>.txt</code> in a Unicode-ready app. Learn why this matters in our <a href="/blog/zawgyi-vs-unicode-burmese-translation">Zawgyi vs. Unicode guide</a>.
+        </li>
+      </ul>
+
+      <h2>When to Use Human Review</h2>
+      <p>
+        Automated document translation is ideal for understanding English study materials, personal letters, travel itineraries, and everyday workplace drafts. For official immigration paperwork, court filings, contracts, or medical records, always have a certified bilingual human translator review the final text—see our <a href="/disclaimer">Disclaimer</a> for details.
+      </p>
+
+      <h2>Related Guides</h2>
+      <p>
+        Want to improve your everyday translations? Check out our <a href="/blog/how-to-translate-english-to-burmese">Complete English to Burmese Translation Guide</a> or compare tools in our <a href="/blog/top-english-to-burmese-translators">Top English to Burmese Translators in 2026</a> review.
+      </p>
+    </div>
+
+    <div class="legal-nav-back">
+      <a href="/blog" class="btn-back">← Back to Blog</a>
+    </div>
+  </article>
+</Layout>

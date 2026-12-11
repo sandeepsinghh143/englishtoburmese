@@ -11,11 +11,32 @@ const description =
 
 const articles = [
   {
+    slug: 'zawgyi-vs-unicode-burmese-translation',
+    title: 'Zawgyi vs Unicode in Burmese Translation: How to Prevent Garbled Text',
+    excerpt:
+      'Understand the difference between legacy Zawgyi and standard Unicode Myanmar script, why garbled text happens across apps, and how to guarantee clean, readable Burmese output.',
+    date: '11 December 2026',
+    isoDate: '2026-12-11',
+    readTime: '6 min read',
+    tag: 'Unicode',
+  },
+  {
+    slug: 'translate-english-documents-to-burmese',
+    title: 'How to Translate English PDF, Word & Text Documents to Burmese',
+    excerpt:
+      'Step-by-step guide to translating .pdf, .docx, and .txt files from English to Unicode Burmese online, with side-by-side review, audio playback, and clean .txt export.',
+    date: '11 December 2026',
+    isoDate: '2026-12-11',
+    readTime: '6 min read',
+    tag: 'Documents',
+  },
+  {
     slug: 'how-to-translate-english-to-burmese',
     title: 'How to Translate English to Burmese: Complete Beginner & Practical Guide',
     excerpt:
       'Master English to Burmese translation with practical steps. Learn Subject-Object-Verb (SOV) sentence ordering, standard Unicode Myanmar script, voice audio dictation, document extraction, and how to avoid common Zawgyi errors.',
     date: '27 October 2026',
+    isoDate: '2026-10-27',
     readTime: '7 min read',
     tag: 'Guide',
   },
@@ -25,6 +46,7 @@ const articles = [
     excerpt:
       'Compare the top English to Burmese translators available online. See how dedicated translators match up against Google Translate, Microsoft Translator, and human services for text, speech, documents, and Unicode font rendering.',
     date: '27 October 2026',
+    isoDate: '2026-10-27',
     readTime: '8 min read',
     tag: 'Comparison',
   },
@@ -42,8 +64,8 @@ const jsonLd = [
       headline: article.title,
       description: article.excerpt,
       url: `https://englishtoburmese.com/blog/${article.slug}`,
-      datePublished: '2026-10-27',
-      dateModified: '2026-10-27',
+      datePublished: article.isoDate,
+      dateModified: article.isoDate,
       author: {
         '@type': 'Organization',
         name: 'englishtoburmese.com',
@@ -89,7 +111,7 @@ const jsonLd = [
       <a href={`/blog/${article.slug}`} class="blog-card">
         <div class="blog-meta">
           <span class="blog-tag">{article.tag}</span>
-          <time datetime="2026-10-27">{article.date}</time>
+          <time datetime={article.isoDate}>{article.date}</time>
           <span>•</span>
           <span>{article.readTime}</span>
         </div>
