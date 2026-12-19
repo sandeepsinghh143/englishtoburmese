@@ -1,0 +1,235 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const breadcrumbs = [
+  { name: 'Blog', path: '/blog' },
+  { name: 'Essential English to Burmese Phrases', path: '/blog/essential-english-to-burmese-phrases' },
+];
+
+const title = 'Essential English to Burmese Phrases & Pronunciation Guide';
+const description =
+  'Learn essential English to Burmese phrases for travel, work, and daily life with Unicode Myanmar script, phonetic pronunciation, and polite particles.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Essential English to Burmese Phrases for Travel, Work & Daily Life',
+    description,
+    url: 'https://englishtoburmese.com/blog/essential-english-to-burmese-phrases',
+    datePublished: '2026-12-19',
+    dateModified: '2026-12-19',
+    author: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      url: 'https://englishtoburmese.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'englishtoburmese.com',
+      logo: 'https://englishtoburmese.com/logo.png',
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': 'https://englishtoburmese.com/blog/essential-english-to-burmese-phrases',
+    },
+  },
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  current="blog"
+  path="/blog/essential-english-to-burmese-phrases"
+  type="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={jsonLd}
+>
+  <article class="legal">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/">
+            <span itemprop="name">Home</span>
+          </a>
+          <meta itemprop="position" content="1" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a itemprop="item" href="/blog">
+            <span itemprop="name">Blog</span>
+          </a>
+          <meta itemprop="position" content="2" />
+        </li>
+        <li aria-hidden="true" class="crumb-separator">/</li>
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" aria-current="page">
+          <span itemprop="name">Essential English to Burmese Phrases</span>
+          <meta itemprop="position" content="3" />
+        </li>
+      </ol>
+    </nav>
+
+    <header class="article-header">
+      <p class="legal-kicker">Phrasebook &amp; Audio</p>
+      <h1>Essential English to Burmese Phrases for Travel, Work &amp; Daily Life</h1>
+      <div class="article-meta">
+        <span>Published: 19 December 2026</span>
+        <span>•</span>
+        <span>6 min read</span>
+        <span>•</span>
+        <span>By englishtoburmese.com Editorial Team</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      <p>
+        Whether you are visiting Myanmar, collaborating with Burmese colleagues, or speaking with family abroad, knowing a handful of everyday <strong>English to Burmese phrases</strong> makes every conversation warmer and clearer.
+      </p>
+
+      <p>
+        Below is a curated phrasebook written in standard Unicode Myanmar script with phonetic pronunciation guides. You can paste any phrase into our <a href="/">English to Burmese translator</a> and tap <strong>Play Burmese</strong> to hear the spoken tones.
+      </p>
+
+      <div class="callout-box">
+        <p>
+          <strong>Politeness Tip:</strong> Adding <span class="burmese-phrase">ပါ</span> (<em>ba</em>) softens requests, while closing with <span class="burmese-phrase">ခင်ဗျာ</span> (<em>khin-bya</em>, male speaker) or <span class="burmese-phrase">ရှင့်</span> (<em>shin</em>, female speaker) adds extra respect.
+        </p>
+      </div>
+
+      <h2>Greetings &amp; Polite Expressions</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>English</th>
+              <th>Burmese (Unicode)</th>
+              <th>Pronunciation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hello / Good day</td>
+              <td><span class="burmese-phrase">မင်္ဂလာပါ</span></td>
+              <td>Mingalaba</td>
+            </tr>
+            <tr>
+              <td>How are you?</td>
+              <td><span class="burmese-phrase">နေကောင်းလား</span></td>
+              <td>Nei kaung la?</td>
+            </tr>
+            <tr>
+              <td>I am fine, thank you</td>
+              <td><span class="burmese-phrase">နေကောင်းပါတယ် ကျေးဇူးပါ</span></td>
+              <td>Nei kaung ba de, kyei-zu-ba</td>
+            </tr>
+            <tr>
+              <td>Thank you very much</td>
+              <td><span class="burmese-phrase">ကျေးဇူးအများကြီးတင်ပါတယ်</span></td>
+              <td>Kyei-zu a-mya-gyi tin-ba-de</td>
+            </tr>
+            <tr>
+              <td>Excuse me / Sorry</td>
+              <td><span class="burmese-phrase">ခွင့်လွှတ်ပါ</span></td>
+              <td>Khwin-hlut-ba</td>
+            </tr>
+            <tr>
+              <td>Goodbye</td>
+              <td><span class="burmese-phrase">သွားတော့မယ်နော်</span></td>
+              <td>Thwa-daw-me naw</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Travel, Directions &amp; Shopping</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>English</th>
+              <th>Burmese (Unicode)</th>
+              <th>Pronunciation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Where is the hotel?</td>
+              <td><span class="burmese-phrase">ဟိုတယ် ဘယ်မှာလဲ</span></td>
+              <td>Hote-te be-hma-le?</td>
+            </tr>
+            <tr>
+              <td>Where is the bathroom?</td>
+              <td><span class="burmese-phrase">သန့်စင်ခန်း ဘယ်မှာလဲ</span></td>
+              <td>Than-sin-gan be-hma-le?</td>
+            </tr>
+            <tr>
+              <td>How much does this cost?</td>
+              <td><span class="burmese-phrase">ဒါ ဘယ်လောက်လဲ</span></td>
+              <td>Da be-lout-le?</td>
+            </tr>
+            <tr>
+              <td>Please help me</td>
+              <td><span class="burmese-phrase">ကျေးဇူးပြုပြီး ကူညီပါ</span></td>
+              <td>Kyei-zu-pyu-bi ku-nyi-ba</td>
+            </tr>
+            <tr>
+              <td>Delicious!</td>
+              <td><span class="burmese-phrase">အရမ်းကောင်းတယ်</span></td>
+              <td>A-yan kaung-de</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Work &amp; Everyday Conversation</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>English</th>
+              <th>Burmese (Unicode)</th>
+              <th>Pronunciation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Yes / Correct</td>
+              <td><span class="burmese-phrase">ဟုတ်ကဲ့</span></td>
+              <td>Hote-ke</td>
+            </tr>
+            <tr>
+              <td>No / Not like that</td>
+              <td><span class="burmese-phrase">မဟုတ်ပါဘူး</span></td>
+              <td>Ma-hote-pa-bu</td>
+            </tr>
+            <tr>
+              <td>I don't understand</td>
+              <td><span class="burmese-phrase">ကျွန်တော် နားမလည်ပါဘူး</span></td>
+              <td>Kyanaw na-ma-le-ba-bu</td>
+            </tr>
+            <tr>
+              <td>Please speak slowly</td>
+              <td><span class="burmese-phrase">ဖြည်းဖြည်းပြောပါ</span></td>
+              <td>Phyei-byei pyaw-ba</td>
+            </tr>
+            <tr>
+              <td>Nice to meet you</td>
+              <td><span class="burmese-phrase">တွေ့ရတာ ဝမ်းသာပါတယ်</span></td>
+              <td>Twei-ya-da wan-tha-ba-de</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Practice with Audio &amp; Custom Sentences</h2>
+      <p>
+        Need to translate a custom sentence that is not on this list? Open our <a href="/">English to Burmese translator</a>, type or dictate your English phrase with <strong>Talk</strong>, and click <strong>Play Burmese</strong> to hear it spoken clearly. For grammar tips, check out <a href="/blog/how-to-translate-english-to-burmese">How to Translate English to Burmese</a> or learn about <a href="/blog/types-of-english-to-burmese-translators">Types of English to Burmese Translators</a>.
+      </p>
+    </div>
+
+    <div class="legal-nav-back">
+      <a href="/blog" class="btn-back">← Back to Blog</a>
+    </div>
+  </article>
+</Layout>

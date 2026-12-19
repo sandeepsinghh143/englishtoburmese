@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 
 const description =
-  'Free English to Burmese translator online. Translate English to Burmese text, sentences, documents, and audio into Unicode Myanmar script — a fast English to Burmese translation tool.';
+  'Translate English to Burmese instantly for free. Convert text, voice audio, Word, and PDF files into Unicode Myanmar script. No signup.';
 
 const faqs = [
   {
@@ -50,6 +50,14 @@ const faqs = [
     a: 'Chrome, Edge, or Safari with microphone permission work best. Allow the mic from the lock icon in the address bar. If an embedded preview blocks the microphone, open englishtoburmese.com in a normal tab.',
   },
   {
+    q: 'What is the Burmese language and how many people speak it?',
+    a: 'Burmese (မြန်မာဘာသာ) is the official language of Myanmar and belongs to the Sino-Tibetan language family. Around 33 million people speak Burmese as a first language, with millions more using it as a second language in Myanmar and diaspora communities worldwide.',
+  },
+  {
+    q: 'What script and tone system does Burmese use?',
+    a: 'Burmese is written in a rounded Brahmic abugida script derived from Old Mon and encoded in Unicode (U+1000–U+109F). It is a tonal language with three main open tones—low, high, and creaky—plus a short stopped tone.',
+  },
+  {
     q: 'Is translation English to Burmese free on englishtoburmese.com?',
     a: 'Yes. You can translate English to Burmese, run English to Burmese translate on sentences, use Talk, play Burmese audio, and extract documents without payment. See the Terms, Disclaimer, and Privacy Policy for how the service may be used.',
   },
@@ -66,11 +74,13 @@ const jsonLd = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'WebApplication',
+    '@type': 'SoftwareApplication',
     name: 'English to Burmese Translator',
+    alternateName: ['English to Burmese', 'Translate English to Burmese'],
     url: 'https://englishtoburmese.com/',
     applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Any',
+    operatingSystem: 'All',
+    isAccessibleForFree: true,
     inLanguage: ['en', 'my'],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     description,
@@ -98,7 +108,7 @@ const jsonLd = [
 ---
 
 <Layout
-  title="English to Burmese Translator | Translate English to Burmese Online"
+  title="English to Burmese Translator | Free, Instant & Accurate"
   description={description}
   current="home"
   path="/"
@@ -128,6 +138,8 @@ const jsonLd = [
         <a href="#why">Why Use This Tool</a>
         <a href="#how">How It Works</a>
         <a href="#compare">Comparison</a>
+        <a href="#about-burmese">About Burmese</a>
+        <a href="#phrases">Common Phrases</a>
         <a href="#script">Unicode vs Zawgyi</a>
         <a href="#tips">Translation Tips</a>
         <a href="#faq">FAQ</a>
@@ -408,7 +420,7 @@ const jsonLd = [
             <p class="kicker">Script</p>
             <h2>Unicode Myanmar, not Zawgyi</h2>
             <p>This <strong>English to Burmese</strong> tool returns Unicode so copied text pastes into Messenger, email, Google Docs, and modern phones. Older <a href="https://en.wikipedia.org/wiki/Zawgyi_font" target="_blank" rel="noopener noreferrer">Zawgyi</a> pages can look broken in current browsers.</p>
-            <p>If a result looks scrambled on a very old device, update the font or OS rather than switching encoding. Readable <strong>English to Burmese language translation</strong> is the goal. We recommend <a href="https://fonts.google.com/specimen/Noto+Sans+Myanmar" target="_blank" rel="noopener noreferrer">Noto Sans Myanmar</a> adhering to the <a href="https://unicode.org/charts/PDF/U1000.pdf" target="_blank" rel="noopener noreferrer">Unicode Standard</a>.</p>
+            <p>If a result looks scrambled on a very old device, update the font or OS rather than switching encoding. Readable <strong>English to Burmese language translation</strong> is the goal. Read our <a href="/blog/zawgyi-vs-unicode-burmese-translation">Zawgyi vs Unicode guide</a> or use <a href="https://fonts.google.com/specimen/Noto+Sans+Myanmar" target="_blank" rel="noopener noreferrer">Noto Sans Myanmar</a> adhering to the <a href="https://unicode.org/charts/PDF/U1000.pdf" target="_blank" rel="noopener noreferrer">Unicode Standard</a>.</p>
           </div>
           <figure class="script-art" aria-hidden="true">
             <svg viewBox="0 0 280 200" fill="none">
@@ -424,6 +436,194 @@ const jsonLd = [
         </div>
       </section>
 
+      <section class="block" id="about-burmese">
+        <div class="block-head">
+          <p class="kicker">Language Overview</p>
+          <h2>About the Burmese language</h2>
+          <p>Key facts about Burmese grammar, script, tones, and speakers—and why a dedicated <strong>English to Burmese translator</strong> handles them more cleanly.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-card">
+            <h3>Sino-Tibetan Roots</h3>
+            <p>Burmese (<strong>မြန်မာဘာသာ</strong>) is the official language of Myanmar, spoken by roughly 33 million native speakers and millions of second-language speakers worldwide.</p>
+          </article>
+          <article class="why-card">
+            <h3>Mon-Derived Script</h3>
+            <p>Its signature circular alphabet evolved from the Old Mon script in the Brahmic family. Each consonant carries an inherent vowel modified by surrounding diacritics.</p>
+          </article>
+          <article class="why-card">
+            <h3>Tonal Pronunciation</h3>
+            <p>Burmese distinguishes meaning through tone—low/plain, high, creaky, and a short checked tone—making <strong>Play Burmese</strong> audio especially useful for learners.</p>
+          </article>
+          <article class="why-card">
+            <h3>SOV Word Order</h3>
+            <p>Unlike English (Subject-Verb-Object), Burmese places the verb and polite particles such as <span lang="my">ပါ</span>, <span lang="my">ခင်ဗျာ</span>, or <span lang="my">ရှင့်</span> at the end of the sentence.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="phrases">
+        <div class="block-head">
+          <p class="kicker">Phrasebook</p>
+          <h2>Common English to Burmese phrases</h2>
+          <p>Everyday <strong>English to Burmese translation sentences</strong> in standard Unicode Myanmar script with pronunciation guides.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>English</th>
+                <th>Burmese (Unicode)</th>
+                <th>Pronunciation</th>
+                <th>Context</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hello / Good day</td>
+                <td lang="my">မင်္ဂလာပါ</td>
+                <td>Mingalaba</td>
+                <td>Polite greeting</td>
+              </tr>
+              <tr>
+                <td>Thank you very much</td>
+                <td lang="my">ကျေးဇူးအများကြီးတင်ပါတယ်</td>
+                <td>Kyei-zu a-mya-gyi tin-ba-de</td>
+                <td>Gratitude</td>
+              </tr>
+              <tr>
+                <td>How are you?</td>
+                <td lang="my">နေကောင်းလား</td>
+                <td>Nei kaung la?</td>
+                <td>Casual check-in</td>
+              </tr>
+              <tr>
+                <td>Excuse me / Sorry</td>
+                <td lang="my">ခွင့်လွှတ်ပါ</td>
+                <td>Khwin-hlut-ba</td>
+                <td>Polite apology</td>
+              </tr>
+              <tr>
+                <td>How much is this?</td>
+                <td lang="my">ဒါ ဘယ်လောက်လဲ</td>
+                <td>Da be-lout-le?</td>
+                <td>Shopping</td>
+              </tr>
+              <tr>
+                <td>Where is the bathroom?</td>
+                <td lang="my">သန့်စင်ခန်း ဘယ်မှာလဲ</td>
+                <td>Than-sin-gan be-hma-le?</td>
+                <td>Travel</td>
+              </tr>
+              <tr>
+                <td>I don't understand</td>
+                <td lang="my">ကျွန်တော် နားမလည်ပါဘူး</td>
+                <td>Kyanaw na-ma-le-ba-bu</td>
+                <td>Conversation</td>
+              </tr>
+              <tr>
+                <td>Good morning</td>
+                <td lang="my">မင်္ဂလာနံနက်ခင်းပါ</td>
+                <td>Mingala nan-net-khin-ba</td>
+                <td>Morning greeting</td>
+              </tr>
+              <tr>
+                <td>Good night</td>
+                <td lang="my">ကောင်းသောညပါ</td>
+                <td>Kaung-thaw nya-ba</td>
+                <td>Evening farewell</td>
+              </tr>
+              <tr>
+                <td>Yes / No</td>
+                <td lang="my">ဟုတ်ကဲ့ / မဟုတ်ပါဘူး</td>
+                <td>Hote-ke / Ma-hote-pa-bu</td>
+                <td>Agreement &amp; denial</td>
+              </tr>
+              <tr>
+                <td>Goodbye</td>
+                <td lang="my">သွားတော့မယ်နော်</td>
+                <td>Thwa-daw-me naw</td>
+                <td>Parting phrase</td>
+              </tr>
+              <tr>
+                <td>My name is…</td>
+                <td lang="my">ကျွန်တော့်နာမည်က…</td>
+                <td>Kyanaw na-me-ga…</td>
+                <td>Introduction</td>
+              </tr>
+              <tr>
+                <td>I love you</td>
+                <td lang="my">မင်းကိုချစ်တယ်</td>
+                <td>Min go chit te</td>
+                <td>Affection</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="block-head" style="margin-top: 2rem;">
+          <h3>Burmese numbers (1 to 10)</h3>
+          <p>Essential counting words in Unicode Myanmar script with spoken pronunciation.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Number</th>
+                <th>Burmese (Unicode)</th>
+                <th>Pronunciation</th>
+                <th>Number</th>
+                <th>Burmese (Unicode)</th>
+                <th>Pronunciation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 (One)</td>
+                <td lang="my">တစ်</td>
+                <td>Tit</td>
+                <td>6 (Six)</td>
+                <td lang="my">ခြောက်</td>
+                <td>Chauk</td>
+              </tr>
+              <tr>
+                <td>2 (Two)</td>
+                <td lang="my">နှစ်</td>
+                <td>Hnit</td>
+                <td>7 (Seven)</td>
+                <td lang="my">ခုနစ်</td>
+                <td>Khu-hnit</td>
+              </tr>
+              <tr>
+                <td>3 (Three)</td>
+                <td lang="my">သုံး</td>
+                <td>Thone</td>
+                <td>8 (Eight)</td>
+                <td lang="my">ရှစ်</td>
+                <td>Shit</td>
+              </tr>
+              <tr>
+                <td>4 (Four)</td>
+                <td lang="my">လေး</td>
+                <td>Lei</td>
+                <td>9 (Nine)</td>
+                <td lang="my">ကိုး</td>
+                <td>Ko</td>
+              </tr>
+              <tr>
+                <td>5 (Five)</td>
+                <td lang="my">ငါး</td>
+                <td>Nga</td>
+                <td>10 (Ten)</td>
+                <td lang="my">တစ်ဆယ်</td>
+                <td>Ta-hse</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">Want more examples? Read our <a href="/blog/essential-english-to-burmese-phrases">full English to Burmese phrasebook</a>, <a href="/blog/how-to-translate-english-to-burmese">step-by-step guide</a>, <a href="/blog/translate-english-documents-to-burmese">document translation guide</a>, or <a href="/blog/top-english-to-burmese-translators">translator comparison</a>.</p>
+      </section>
+
       <section class="block tips" id="tips">
         <div class="block-head">
           <p class="kicker">Clearer results</p>
@@ -436,6 +636,32 @@ const jsonLd = [
           <li><strong>Play Burmese</strong> and follow the Myanmar box before you send the text.</li>
           <li><strong>Prefer .docx or text PDFs</strong> over photographed pages.</li>
         </ol>
+      </section>
+
+      <section class="block" id="guides">
+        <div class="block-head">
+          <p class="kicker">Tools &amp; Guides</p>
+          <h2>More resources for English to Burmese translation</h2>
+          <p>Explore our guides on Burmese grammar, Unicode script, document workflows, and translation tools.</p>
+        </div>
+        <div class="audience-grid">
+          <article>
+            <h3><a href="/blog/how-to-translate-english-to-burmese">Step-by-Step Guide</a></h3>
+            <p>Learn SOV sentence order, polite particles, voice dictation, and clear English phrasing.</p>
+          </article>
+          <article>
+            <h3><a href="/blog/zawgyi-vs-unicode-burmese-translation">Unicode vs Zawgyi</a></h3>
+            <p>Understand why garbled Burmese text happens and how strict Unicode keeps text readable.</p>
+          </article>
+          <article>
+            <h3><a href="/blog/translate-english-documents-to-burmese">PDF &amp; Word Files</a></h3>
+            <p>Translate <code>.pdf</code>, <code>.docx</code>, and <code>.txt</code> files side-by-side and export clean UTF-8 text.</p>
+          </article>
+          <article>
+            <h3><a href="/blog/types-of-english-to-burmese-translators">Types of Translators</a></h3>
+            <p>Compare NMT, AI context tools, voice speech engines, dictionaries, and human translators.</p>
+          </article>
+        </div>
       </section>
 
       <section class="block faq-block" id="faq" aria-labelledby="faq-heading">

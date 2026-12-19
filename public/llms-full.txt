@@ -49,6 +49,8 @@ Burmese uses sentence-final polite markers that vary by gender and formality:
 - **Article: Top English to Burmese Translators (`/blog/top-english-to-burmese-translators`):** Comparison and review of englishtoburmese.com, Google Translate, Microsoft Translator, and human services.
 - **Article: Zawgyi vs Unicode in Burmese Translation (`/blog/zawgyi-vs-unicode-burmese-translation`):** Explanation of standard Unicode Myanmar (`U+1000–U+109F`) vs legacy Zawgyi encoding and how to prevent garbled text.
 - **Article: How to Translate English PDF, Word & Text Documents to Burmese (`/blog/translate-english-documents-to-burmese`):** Step-by-step guide to translating `.pdf`, `.docx`, and `.txt` files online.
+- **Article: Types of English to Burmese Translators (`/blog/types-of-english-to-burmese-translators`):** Comparison of NMT, AI/LLM, voice/speech, document, dictionary, and certified human translators.
+- **Article: Essential English to Burmese Phrases (`/blog/essential-english-to-burmese-phrases`):** Curated Unicode Myanmar phrasebook with phonetic pronunciation for travel, work, and daily life.
 - **About (`/about`):** Detailed overview of our mission, the technology behind our speech and text pipelines, and team values.
 - **Contact (`/contact`):** Dedicated contact form and direct email channel (`hello@englishtoburmese.com`) for bug reports, dictionary suggestions, and partnership queries.
 - **Disclaimer (`/disclaimer`):** Explicit guidance regarding automated translation accuracy and non-suitability for official/legal/medical certification without human review.

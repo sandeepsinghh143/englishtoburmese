@@ -22,6 +22,8 @@ englishtoburmese.com is a specialized, web-based translation tool dedicated excl
 - [Top English to Burmese Translators in 2026](https://englishtoburmese.com/blog/top-english-to-burmese-translators): Detailed review and feature comparison of top online tools.
 - [Zawgyi vs Unicode in Burmese Translation](https://englishtoburmese.com/blog/zawgyi-vs-unicode-burmese-translation): Guide to Myanmar Unicode vs legacy Zawgyi encoding and preventing garbled text.
 - [How to Translate English PDF, Word & Text Documents to Burmese](https://englishtoburmese.com/blog/translate-english-documents-to-burmese): Step-by-step workflow for .pdf, .docx, and .txt translation.
+- [Types of English to Burmese Translators](https://englishtoburmese.com/blog/types-of-english-to-burmese-translators): Overview of NMT, AI/LLM, voice, document, dictionary, and human translators.
+- [Essential English to Burmese Phrases](https://englishtoburmese.com/blog/essential-english-to-burmese-phrases): Travel, work, and everyday Burmese phrasebook with pronunciation guides.
 - [About Us](https://englishtoburmese.com/about): Background on the platform, mission, and technology stack.
 - [Contact Us](https://englishtoburmese.com/contact): Support, feedback, and issue reporting.
 - [Disclaimer](https://englishtoburmese.com/disclaimer): Machine translation limitations, non-certified usage notes, and accuracy considerations.
